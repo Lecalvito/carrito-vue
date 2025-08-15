@@ -1,0 +1,25 @@
+body { 
+    background:#f8fafc; 
+}
+.product-card { 
+    transition: transform .15s ease-in-out; 
+}
+.product-card:hover { 
+    transform: translateY(-2px); 
+}
+.sticky-summary { 
+    position: sticky; top: 1rem; 
+}
+.cart-item-icon { 
+    font-size:1.6rem; 
+    width:2rem; 
+    display:inline-block; 
+    text-align:center; 
+}
+.qty-btn { 
+    min-width:2.25rem; 
+}
+.empty-hint { 
+    color:#6c757d; 
+    font-style:italic; 
+}
